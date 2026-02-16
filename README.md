@@ -1,48 +1,101 @@
-UPI Transactions Data Analysis (Power BI)
+💳 UPI Transactions Data Analysis (Power BI)
 📌 Project Overview
-This project analyzes UPI (Unified Payments Interface) transaction data to visualize the growth and patterns of digital payments. The dashboard provides insights into monthly transaction trends, the performance of various UPI apps, and the distribution of transaction types.
+
+This project focuses on analyzing UPI (Unified Payments Interface) transaction data using Power BI to understand digital payment growth, usage patterns, and app performance.
+The interactive dashboard highlights key trends such as transaction volume, transaction value, market share of UPI apps, and success vs failure rates across different time periods.
+
+The goal of this project is to transform raw transaction data into meaningful business insights through data visualization and DAX-driven analysis.
 
 📊 Key Features & Visuals
-Based on the project structure, the following analysis is included:
+📈 Transaction Volume Trends
 
+Monthly and yearly growth of total UPI transactions
 
-Transaction Volume Trends: Monthly and yearly growth of total UPI transactions.
-+2
+Trend analysis to identify peak usage periods
 
+Comparison of transaction counts over time
 
-Transaction Value Analysis: Analysis of the total monetary value processed through the network.
-+1
+💰 Transaction Value Analysis
 
+Total transaction value processed through UPI
 
-Market Share: Breakdown of transactions by major UPI service providers.
+Year-over-year value growth
 
+High-value transaction trend analysis
 
-Success vs. Failure Rates: Monitoring transaction status across different time periods.
+🏆 Market Share Analysis
 
-🛠️ Tools Used
+Breakdown of transactions by major UPI apps
 
-Power BI Desktop: For data transformation (Power Query), modeling, and visualization.
+Performance comparison of service providers
 
+Share of total transactions across platforms
 
-DAX (Data Analysis Expressions): Used to create custom measures for calculating transaction growth and percentages.
-+1
+✅ Success vs ❌ Failure Rates
 
+Monitoring transaction success and failure status
 
-Power Query: Used for data cleaning and pre-processing.
+Period-wise transaction performance
+
+Reliability insights of digital payment systems
+
+🛠️ Tools & Technologies Used
+
+Power BI Desktop – Data visualization & dashboard creation
+
+Power Query – Data cleaning and transformation
+
+DAX (Data Analysis Expressions) – Custom measures & calculations
+
+Data Modeling – Relationship building and structured analysis
 
 📂 Data Model
-The project utilizes a structured data model involving:
 
+The project uses a structured data model consisting of:
 
-Transaction Data: Core table containing details like Date, Amount, and Transaction Status.
-+1
+🔹 Transaction Data
 
+Date
 
-Metadata: Information regarding report themes and static resources used for consistent styling.
+Transaction Amount
+
+Transaction Status (Success/Failure)
+
+UPI App / Provider
+
+🔹 Metadata
+
+Report themes
+
+Styling elements
+
+Static resources for consistent dashboard design
 
 🚀 How to View the Report
-Download the Power BI Project 3 (UPI Transactions Data Analysis).pbix file from this repository.
 
-Open the file using Power BI Desktop.
+Download the Power BI Project 3 (UPI Transactions Data Analysis).pbix file from this repository
 
-Interact with the filters and visuals to explore the data.
+Open the file using Power BI Desktop
+
+Explore the interactive dashboard using filters and slicers
+
+🎯 Project Insights
+
+Rapid growth in digital payments through UPI
+
+Identification of top-performing UPI applications
+
+Seasonal trends in transaction volume and value
+
+Improved understanding of transaction success rates
+
+🔗 Author
+
+Siddem Mohan Krishna
+Data Analytics Enthusiast | Power BI | SQL | Python
+
+⭐ If you like this project
+
+Give this repository a star and share your feedback!
+
+#PowerBI #DataAnalytics #UPI #Dashboard #BusinessIntelligence #DataVisualization
